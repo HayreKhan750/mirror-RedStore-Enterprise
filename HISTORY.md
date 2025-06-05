@@ -1,1 +1,2 @@
 - 2025-06-05T18:04:29: style: align with brand guidelines
+- 2025-06-05T16:31:04: docs: update technical specifications
