@@ -1,3 +1,4 @@
 - 2025-06-05T18:04:29: style: align with brand guidelines
 - 2025-06-05T16:31:04: docs: update technical specifications
 - 2025-06-05T12:49:42: style: align with brand guidelines
+- 2025-06-07T17:50:07: refactor: improve component modularity
