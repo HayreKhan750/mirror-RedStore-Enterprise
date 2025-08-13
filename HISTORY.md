@@ -87,3 +87,4 @@
 - 2025-08-12T18:38:19: perf: optimize asset loading speed
 - 2025-08-13T18:09:37: fix: resolve cross-browser compatibility issues
 - 2025-08-13T11:52:41: test: implement unit tests for core logic
+- 2025-08-13T15:40:33: fix: resolve cross-browser compatibility issues
