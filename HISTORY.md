@@ -100,3 +100,4 @@
 - 2025-08-20T18:10:16: docs: update technical specifications
 - 2025-08-20T16:42:34: test: implement unit tests for core logic
 - 2025-08-24T10:49:16: test: implement unit tests for core logic
+- 2025-08-28T17:30:44: fix: resolve cross-browser compatibility issues
