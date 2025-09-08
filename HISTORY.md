@@ -114,3 +114,4 @@
 - 2025-09-07T11:49:28: perf: optimize asset loading speed
 - 2025-09-07T18:59:27: perf: optimize asset loading speed
 - 2025-09-07T12:35:56: refactor: improve component modularity
+- 2025-09-08T14:24:40: style: align with brand guidelines
