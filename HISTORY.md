@@ -117,3 +117,4 @@
 - 2025-09-08T14:24:40: style: align with brand guidelines
 - 2025-09-10T11:42:10: feat: add advanced filtering logic
 - 2025-09-10T16:52:55: chore: dependency security audit
+- 2025-09-10T17:55:16: chore: dependency security audit
