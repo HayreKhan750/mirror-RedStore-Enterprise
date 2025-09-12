@@ -124,3 +124,4 @@
 - 2025-09-11T11:55:23: fix: resolve cross-browser compatibility issues
 - 2025-09-12T15:11:46: docs: update technical specifications
 - 2025-09-12T18:00:47: fix: resolve cross-browser compatibility issues
+- 2025-09-12T11:35:13: test: implement unit tests for core logic
