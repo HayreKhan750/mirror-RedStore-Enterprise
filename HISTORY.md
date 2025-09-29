@@ -130,3 +130,4 @@
 - 2025-09-13T10:05:14: feat: add advanced filtering logic
 - 2025-09-13T11:03:16: refactor: improve component modularity
 - 2025-09-29T10:07:38: feat: add advanced filtering logic
+- 2025-09-29T14:39:11: style: align with brand guidelines
