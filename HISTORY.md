@@ -145,3 +145,4 @@
 - 2025-10-10T15:19:34: refactor: improve component modularity
 - 2025-10-17T18:40:20: refactor: improve component modularity
 - 2025-10-17T11:01:22: docs: update technical specifications
+- 2025-10-17T11:10:15: test: implement unit tests for core logic
