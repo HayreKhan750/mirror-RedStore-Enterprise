@@ -150,3 +150,4 @@
 - 2025-10-19T09:57:46: perf: optimize asset loading speed
 - 2025-10-20T11:27:47: fix: resolve cross-browser compatibility issues
 - 2025-10-22T15:29:12: fix: resolve cross-browser compatibility issues
+- 2025-10-23T18:50:07: feat: add advanced filtering logic
