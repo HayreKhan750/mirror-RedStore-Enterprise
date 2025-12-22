@@ -210,3 +210,4 @@
 - 2025-12-21T17:14:35: feat: enhance UI responsiveness
 - 2025-12-22T18:07:39: feat: enhance UI responsiveness
 - 2025-12-22T09:09:27: feat: add advanced filtering logic
+- 2025-12-22T09:09:01: style: align with brand guidelines
