@@ -255,3 +255,4 @@
 - 2026-03-02T17:39:08: feat: add advanced filtering logic
 - 2026-03-02T17:22:44: style: align with brand guidelines
 - 2026-03-05T09:21:47: test: implement unit tests for core logic
+- 2026-03-05T14:14:22: chore: dependency security audit
