@@ -287,3 +287,4 @@
 - 2026-03-31T10:01:03: style: align with brand guidelines
 - 2026-04-01T15:49:41: style: align with brand guidelines
 - 2026-04-01T10:21:33: test: implement unit tests for core logic
+- 2026-04-01T17:24:44: fix: resolve cross-browser compatibility issues
