@@ -316,3 +316,4 @@
 - 2026-04-23T15:51:56: docs: update technical specifications
 - 2026-04-23T17:44:30: chore: dependency security audit
 - 2026-04-23T18:06:14: chore: dependency security audit
+- 2026-04-25T10:54:58: feat: add advanced filtering logic
