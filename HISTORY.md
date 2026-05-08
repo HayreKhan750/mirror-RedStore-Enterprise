@@ -340,3 +340,4 @@
 - 2026-05-08T10:44:42: docs: update technical specifications
 - 2026-05-08T18:57:38: style: align with brand guidelines
 - 2026-05-08T10:44:47: test: implement unit tests for core logic
+- 2026-05-08T18:35:45: chore: dependency security audit
