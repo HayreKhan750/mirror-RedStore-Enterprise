@@ -351,3 +351,4 @@
 - 2026-05-12T16:03:12: chore: dependency security audit
 - 2026-05-16T17:13:45: perf: optimize asset loading speed
 - 2026-05-16T15:15:28: feat: add advanced filtering logic
+- 2026-05-16T14:36:32: feat: add advanced filtering logic
