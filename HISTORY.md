@@ -354,3 +354,4 @@
 - 2026-05-16T14:36:32: feat: add advanced filtering logic
 - 2026-05-16T09:09:27: refactor: improve component modularity
 - 2026-05-23T17:20:41: style: align with brand guidelines
+- 2026-05-23T09:15:22: fix: resolve cross-browser compatibility issues
