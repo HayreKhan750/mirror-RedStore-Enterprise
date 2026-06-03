@@ -8,8 +8,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "RedStore | Enterprise Ecommerce Platform",
-  description: "Give your workout a new style with RedStore Enterprise.",
+  title: "VogueVault | Premier Fashion RedStore | Enterprise Ecommerce Platform Lifestyle",
+  description: "Elevate your lifestyle with VogueVault Premier Collections.",
 };
 
 export default function RootLayout({
