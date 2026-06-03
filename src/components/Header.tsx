@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { useState } from "react";
 import { ShoppingCart, Menu, X, User, Search } from "lucide-react";
+import { useCart } from "@/lib/CartContext";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { cartCount } = useCart();
 
   return (
     <div className="bg-white sticky top-0 z-[100] border-b border-gray-100">
@@ -39,7 +41,7 @@ export default function Header() {
 
               <Link href="/cart" className="relative group p-2 hover:bg-gray-50 rounded-full transition-colors">
                 <ShoppingCart className="w-6 h-6 text-gray-700 group-hover:text-primary transition-colors" />
-                <span className="absolute top-0 right-0 bg-primary text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold border-2 border-white shadow-sm">0</span>
+                <span className="absolute top-0 right-0 bg-primary text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold border-2 border-white shadow-sm">{cartCount}</span>
               </Link>
 
               <Link href="/account" className="p-2 hover:bg-gray-50 rounded-full transition-colors">

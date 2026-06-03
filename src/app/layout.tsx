@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
+import { CartProvider } from "@/lib/CartContext";
 
 const poppins = Poppins({ 
   subsets: ["latin"], 
@@ -8,7 +9,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "VogueVault | Premier Fashion RedStore | Enterprise Ecommerce Platform Lifestyle",
+  title: "USHOP Global | The Future of Enterprise Commerce",
   description: "Experience global-tier ecommerce excellence with USHOP Global.",
 };
 
@@ -19,7 +20,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={poppins.className}>{children}</body>
+      <body className={poppins.className}>
+        <CartProvider>
+          {children}
+        </CartProvider>
+      </body>
     </html>
   );
 }
