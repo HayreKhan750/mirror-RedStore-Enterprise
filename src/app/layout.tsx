@@ -9,7 +9,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "VogueVault | Premier Fashion RedStore | Enterprise Ecommerce Platform Lifestyle",
-  description: "Elevate your lifestyle with VogueVault Premier Collections.",
+  description: "Experience global-tier ecommerce excellence with USHOP Global.",
 };
 
 export default function RootLayout({
